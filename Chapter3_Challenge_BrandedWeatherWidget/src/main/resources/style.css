@@ -1,0 +1,108 @@
+/* Urban Pulse Labs Theme */
+/* Palette: Concrete Greys, Tech Blues, Vibrant Accents */
+
+.root-pane {
+    -fx-background-color: #2c3e50; /* Dark urban grey/blue background */
+    -fx-font-family: "Segoe UI", "Roboto", sans-serif; /* Modern, sleek sans-serif */
+}
+
+/* Top Section */
+.top-container {
+    -fx-background-color: #34495e;
+    -fx-border-color: #2980b9;
+    -fx-border-width: 0 0 2 0;
+}
+
+.city-heading {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ecf0f1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 5, 0, 0, 1);
+}
+
+.city-input {
+    -fx-background-color: #ecf0f1;
+    -fx-text-fill: #2c3e50;
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.refresh-button {
+    -fx-background-color: #3498db; /* Tech Blue */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.refresh-button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.refresh-button:disabled {
+    -fx-background-color: #7f8c8d;
+    -fx-opacity: 0.7;
+}
+
+/* Center Section */
+.center-container {
+    -fx-padding: 20;
+}
+
+.temp-label {
+    -fx-font-size: 64px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e74c3c; /* Vibrant accent for temperature */
+}
+
+.condition-label {
+    -fx-font-size: 20px;
+    -fx-text-fill: #bdc3c7;
+}
+
+.pulse-node {
+    -fx-fill: #3498db;
+    -fx-stroke: #ecf0f1;
+    -fx-stroke-width: 2;
+    -fx-effect: dropshadow(gaussian, #3498db, 10, 0.5, 0, 0);
+}
+
+.info-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #95a5a6;
+    -fx-padding: 5;
+    -fx-background-color: rgba(0, 0, 0, 0.2);
+    -fx-background-radius: 3;
+}
+
+/* Bottom Section */
+.bottom-container {
+    -fx-background-color: #34495e;
+    -fx-border-color: #2980b9;
+    -fx-border-width: 2 0 0 0;
+}
+
+.forecast-card {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 10;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 1);
+    -fx-min-width: 80;
+}
+
+.forecast-day {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3498db;
+}
+
+.forecast-temp {
+    -fx-font-size: 16px;
+    -fx-text-fill: #ecf0f1;
+}
+
+.forecast-cond {
+    -fx-font-size: 12px;
+    -fx-text-fill: #bdc3c7;
+    -fx-font-style: italic;
+}

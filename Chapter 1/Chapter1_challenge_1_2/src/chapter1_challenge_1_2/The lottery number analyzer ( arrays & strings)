@@ -1,0 +1,51 @@
+/*
+ Project: Chapter1_Challenge_1_2
+ Purpose: Analyze a list of lottery numbers in the form "XX-XX-XX-XX-XX":
+  - remove dashes
+  - convert to array of digits
+  - compute sum and average of digits
+  - determine which ticket has the highest average digit value
+*/
+
+public class Chapter1_Challenge_1_2 {
+    public static void main(String[] args) {
+        String[] winningNumbers = {
+            "12-34-56-78-90",
+            "33-44-11-66-22",
+            "01-02-03-04-05"
+        };
+
+        double highestAverage = Double.NEGATIVE_INFINITY;
+        String highestTicket = null;
+
+        for (String ticket : winningNumbers) {
+            System.out.println("Analyzing: " + ticket);
+
+            // remove dashes
+            String clean = ticket.replace("-", "");
+
+            // convert to integer array of digits
+            char[] chars = clean.toCharArray();
+            int[] digits = new int[chars.length];
+            int sum = 0;
+            for (int i = 0; i < chars.length; i++) {
+                digits[i] = Character.getNumericValue(chars[i]);
+                sum += digits[i];
+            }
+
+            double average = (double) sum / digits.length;
+
+            System.out.printf("Digit Sum: %d, Digit Average: %.1f%n", sum, average);
+
+            // track highest average
+            if (average > highestAverage) {
+                highestAverage = average;
+                highestTicket = ticket;
+            }
+        }
+
+        System.out.println();
+        System.out.printf("The winning number with the highest average is: %s with an average of %.1f%n",
+                          highestTicket, highestAverage);
+    }
+}

@@ -1,0 +1,190 @@
+/* --- A Modern & Visually Pleasing Theme for Diary Manager --- */
+
+/* --- Global Styles & Fonts --- */
+.root {
+    -fx-font-family: "System", "Segoe UI", Helvetica, Arial, sans-serif;
+    -fx-background-color: #F8F9FA; /* Softer, off-white background */
+    -fx-font-size: 14px;
+}
+
+/* --- Left Navigation Pane --- */
+.vbox-left-pane {
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 20px;
+    -fx-spacing: 15px;
+    -fx-border-color: transparent #E9ECEF transparent transparent; /* Subtle right border */
+    -fx-border-width: 1px;
+}
+
+/* --- Search Field --- */
+.text-field {
+    -fx-background-color: #F1F3F5;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-border-width: 1px;
+    -fx-border-color: transparent;
+    -fx-padding: 10px 18px;
+    -fx-prompt-text-fill: #868E96;
+    -fx-highlight-fill: #84C0FB;
+}
+.text-field:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #4C9AFF;
+    -fx-effect: dropshadow(gaussian, rgba(76, 154, 255, 0.3), 8, 0, 0, 0);
+}
+
+/* --- Entry List View --- */
+.list-view {
+    -fx-background-color: transparent;
+}
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 12px 8px;
+    -fx-text-fill: #495057;
+    -fx-font-size: 13px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-margin: 0 0 5px 0;
+}
+.list-cell:filled:selected, .list-cell:filled:selected:hover {
+    -fx-background-color: #4C9AFF;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.list-cell:filled:hover {
+    -fx-background-color: #F1F3F5;
+}
+.list-cell .text {
+    -fx-line-spacing: 4px; /* Spacing between title and date */
+}
+
+/* --- Buttons --- */
+.button {
+    -fx-background-color: #4C9AFF; /* A pleasing, modern blue */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10px;
+    -fx-padding: 12px 22px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 2);
+    -fx-transition: all 0.2s ease-in-out;
+}
+.button:hover {
+    -fx-background-color: #3C8AFB;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 3);
+}
+.button:pressed {
+    -fx-background-color: #2A7AFA;
+    -fx-effect: none;
+}
+
+/* Secondary Button (Delete) */
+.button-secondary {
+    -fx-background-color: #F1F3F5;
+    -fx-text-fill: #E03131;
+    -fx-border-color: transparent;
+    -fx-effect: none;
+}
+.button-secondary:hover {
+    -fx-background-color: #FFE3E3;
+}
+.button-secondary:pressed {
+    -fx-background-color: #FFC9C9;
+}
+
+/* --- Center Editor Pane --- */
+.vbox-center-pane {
+    -fx-padding: 10px 25px;
+    -fx-spacing: 15px;
+}
+.text-field-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 700; /* Bolder */
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 10px 0;
+    -fx-text-fill: #212529;
+}
+.html-editor {
+    -fx-border-color: #DEE2E6;
+    -fx-border-radius: 8px;
+}
+
+/* --- Toggle Button (Theme Switch) --- */
+.toggle-button {
+    -fx-background-color: #DEE2E6;
+    -fx-text-fill: #495057;
+    -fx-background-radius: 20px;
+    -fx-padding: 8px 16px;
+    -fx-font-size: 12px;
+    -fx-effect: none;
+}
+.toggle-button:selected {
+    -fx-background-color: #343A40;
+    -fx-text-fill: white;
+}
+
+/* --- Status Bar --- */
+.label-status {
+    -fx-text-fill: #868E96;
+    -fx-font-size: 12px;
+    -fx-padding: 8px 25px;
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E9ECEF transparent transparent transparent;
+    -fx-border-width: 1px;
+}
+
+/* --- Dark Mode Theme --- */
+.root.dark-mode {
+    -fx-background-color: #18191A;
+}
+.dark-mode .vbox-left-pane {
+    -fx-background-color: #242526;
+    -fx-border-color: transparent #3A3B3C transparent transparent;
+}
+.dark-mode .text-field {
+    -fx-background-color: #3A3B3C;
+    -fx-text-fill: #E4E6EB;
+    -fx-prompt-text-fill: #B0B3B8;
+}
+.dark-mode .text-field:focused {
+    -fx-background-color: #3A3B3C;
+    -fx-border-color: #4C9AFF;
+}
+.dark-mode .list-cell {
+    -fx-text-fill: #B0B3B8;
+}
+.dark-mode .list-cell:filled:selected, .dark-mode .list-cell:filled:selected:hover {
+    -fx-background-color: #4C9AFF;
+    -fx-text-fill: #FFFFFF;
+}
+.dark-mode .list-cell:filled:hover {
+    -fx-background-color: #3A3B3C;
+}
+.dark-mode .text-field-title {
+    -fx-text-fill: #E4E6EB;
+}
+.dark-mode .html-editor {
+    -fx-border-color: #3A3B3C;
+}
+.dark-mode .label-status {
+    -fx-background-color: #242526;
+    -fx-text-fill: #B0B3B8;
+    -fx-border-color: #3A3B3C transparent transparent transparent;
+}
+.dark-mode .button-secondary {
+    -fx-background-color: #3A3B3C;
+    -fx-text-fill: #FF8787;
+}
+.dark-mode .button-secondary:hover {
+    -fx-background-color: #5C3F3F;
+}
+.dark-mode .toggle-button {
+    -fx-background-color: #3A3B3C;
+    -fx-text-fill: #E4E6EB;
+}
+.dark-mode .toggle-button:selected {
+    -fx-background-color: #E4E6EB;
+    -fx-text-fill: #18191A;
+}
